@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Game Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>Game Hub support</h1>
+  </header>
+  <p class="lede">Six classic games in one app: Solitaire, FreeCell, Go, Reversi, Sudoku and Burst &amp; Find. No account, no ads, no tracking.</p>
+
+  <h2>Questions</h2>
+  <p><strong>Where are Settings?</strong>
+    Tap the gear on the game list. Each game also has its own Game Options.</p>
+  <p><strong>How do I start my stats again?</strong>
+    Settings → Progress → Reset All. It deletes every game's results and takes your level back to 1. It can't be undone.</p>
+  <p><strong>Can I play a FreeCell or Solitaire deal again?</strong>
+    Every deal has a number. Choose a deal by its number to play it again, or to play the same one as a friend.</p>
+  <p><strong>How do I learn Go, Reversi or Sudoku techniques?</strong>
+    Each has a Learn guide with short lessons on a real board: the book button on a Mac, or the ⋯ menu on iPhone and iPad.</p>
+  <p><strong>Do my stats move to a new iPhone?</strong>
+    They're kept on the device, so they move with a backup of your iPhone or iPad (iCloud or a computer) when you restore it on a new one.</p>
+  <p><strong>Is my data sent anywhere?</strong>
+    No. See the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p id="contact">Ask a question, suggest a game or report a problem on <a id="issues" href="#">the issues page</a> (a free GitHub account is needed). Please say which device you use and the version shown in Settings → About.</p>
+
+  <nav><a href="./">Support</a><a href="privacy.html">Privacy</a></nav>
+</main>
+<script>
+  // GitHub Pages serves this at <user>.github.io/<repo>/; the issues page is github.com/<user>/<repo>/issues.
+  const user = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : null;
+  const repo = location.pathname.split('/').filter(Boolean)[0];
+  if (user && repo) document.getElementById('issues').href = `https://github.com/${user}/${repo}/issues`;
+</script>
+</body>
+</html>
